@@ -132,6 +132,15 @@ In Spring 2026, I visited the Stanford Economics Department as a Visiting Studen
 
 </div>
 
+### Work in Progress
+
+<div class="abstract-container is-paper">
+  <div class="paper-row">
+    <span>“Really Uncertain Firm Dynamics” (with Yoshiya Yokomoto)</span>
+    <span class="paper-summary">We ask whether uncertainty shocks affect firm entry and exit, and whether this amplifies their aggregate effects.</span>
+  </div>
+</div>
+
 ## Teaching {#teaching}
 
 *Bocconi University, Milan (Italy)*

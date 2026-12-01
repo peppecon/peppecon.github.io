@@ -516,6 +516,11 @@ html {
   font-weight: 700;
 }
 
+/* Row with nothing below it (work in progress): even padding */
+.paper-row:last-child {
+  padding-bottom: 14px;
+}
+
 .paper-note {
   font-family: var(--font-sans);
   font-size: 0.85rem;
