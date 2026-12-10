@@ -72,6 +72,7 @@ In Spring 2026, I visited the Stanford Economics Department as a Visiting Studen
     <a href="/files/jmp.pdf" target="_blank" rel="noopener noreferrer">Draft</a>
     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5315959" target="_blank" rel="noopener noreferrer">SSRN</a>
     <a href="/files/DeDominicisPiero_NBERSI2026.pdf" target="_blank" rel="noopener noreferrer">NBER Summer Institute Slides</a>
+    <a href="/files/DeDominicisPiero_IZALISER2026_poster.pdf" target="_blank" rel="noopener noreferrer">IZA@LISER Conference Poster</a>
   </div>
 
   <div class="abstract-content">
