@@ -142,6 +142,13 @@ In Spring 2026, I visited the Stanford Economics Department as a Visiting Studen
   </div>
 </div>
 
+<div class="abstract-container is-paper">
+  <div class="paper-row">
+    <span>“Technology Adoption and Firm Dynamics When Reorganization Is Costly”</span>
+    <span class="paper-summary">I develop a general equilibrium model of firm dynamics to study how labor market frictions shape technology adoption and the reallocation of workers within and across firms.</span>
+  </div>
+</div>
+
 ## Teaching {#teaching}
 
 *Bocconi University, Milan (Italy)*
